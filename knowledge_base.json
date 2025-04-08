@@ -1,0 +1,17 @@
+{
+  "dental": {
+    "services": ["teeth cleaning", "braces", "tooth extraction", "consultation"],
+    "hours": "Mon-Fri 9am-5pm",
+    "location": "Kampala, Uganda"
+  },
+  "bakery": {
+    "products": ["bread", "cakes", "pastries", "birthday cakes"],
+    "hours": "Daily 7am-8pm",
+    "location": "Kampala, Uganda"
+  },
+  "retail": {
+    "products": ["electronics", "clothes", "groceries"],
+    "hours": "Mon-Sun 8am-9pm",
+    "location": "Kampala, Uganda"
+  }
+}
